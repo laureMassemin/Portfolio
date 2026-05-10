@@ -1,0 +1,23 @@
+.footer {
+  background: var(--ink);
+  padding: 1.1rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: var(--border);
+}
+
+.footer-text {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.58rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #5a5040;
+}
+
+.footer-mark {
+  font-family: 'Fraunces', serif;
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: var(--pink);
+}

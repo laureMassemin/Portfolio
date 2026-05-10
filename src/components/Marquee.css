@@ -1,0 +1,27 @@
+.marquee-bar {
+  background: var(--ink);
+  color: var(--pink);
+  padding: 0.55rem 0;
+  white-space: nowrap;
+  overflow: hidden;
+  border-top: var(--border);
+  border-bottom: var(--border);
+}
+
+.marquee-inner {
+  display: inline-flex;
+  animation: marquee 22s linear infinite;
+}
+
+.marquee-item {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-right: 2.5rem;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}

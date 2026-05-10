@@ -1,0 +1,74 @@
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.1rem;
+}
+
+.proj-card {
+  background: #fff;
+  border: 2px solid var(--ink);
+  padding: 1.3rem;
+  position: relative;
+  transition: transform 0.2s;
+  cursor: default;
+}
+
+.proj-card:hover { transform: translateY(-5px); }
+
+.proj-card--pink    { background: var(--pink-light); }
+.proj-card--green   { background: var(--green-light); }
+.proj-card--yellow  { background: var(--yellow-light); }
+.proj-card--blue    { background: var(--blue-light); }
+.proj-card--lavender{ background: var(--lavender); }
+.proj-card--peach   { background: var(--peach); }
+
+.proj-tape {
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 44px;
+  height: 15px;
+  border: 1px solid rgba(0,0,0,0.12);
+}
+
+.proj-year {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.55rem;
+  letter-spacing: 0.14em;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+}
+
+.proj-name {
+  font-family: 'Fraunces', serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.4rem;
+  color: var(--ink);
+}
+
+.proj-desc {
+  font-size: 0.78rem;
+  font-weight: 300;
+  line-height: 1.55;
+  color: #4a4030;
+  margin-bottom: 0.8rem;
+}
+
+.proj-techs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.tech {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.55rem;
+  letter-spacing: 0.05em;
+  background: var(--ink);
+  color: #f5e6d0;
+  padding: 0.2rem 0.5rem;
+}

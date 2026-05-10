@@ -1,0 +1,101 @@
+.hero {
+  position: relative;
+  padding: 0;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 3rem 3rem 2.5rem;
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.hero-label {
+  display: inline-block;
+  background: var(--pink);
+  color: #6b1a30;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.8rem;
+  margin-bottom: 1.1rem;
+  border: 2px solid var(--ink);
+  transform: rotate(-1deg);
+  display: inline-block;
+}
+
+.hero-name {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(3rem, 5.5vw, 5rem);
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+  margin-bottom: 1.1rem;
+}
+
+.hero-name .pink-italic {
+  color: var(--pink-dark);
+  font-style: italic;
+}
+
+.hero-sub {
+  font-weight: 300;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--muted);
+  max-width: 380px;
+  margin-bottom: 1.6rem;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* ─── Stickers ─── */
+.hero-right {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  align-items: flex-end;
+  flex-shrink: 0;
+}
+
+.sticker {
+  background: #fff;
+  border: 2px solid var(--ink);
+  padding: 0.65rem 1rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.62rem;
+  min-width: 130px;
+  transition: transform 0.2s;
+}
+
+.sticker:hover { transform: scale(1.04) rotate(0deg) !important; }
+
+.sticker-pink   { background: var(--pink-light); transform: rotate(2deg); }
+.sticker-green  { background: var(--green-light); transform: rotate(-1.5deg); }
+.sticker-yellow { background: var(--yellow-light); transform: rotate(1deg); }
+
+.sticker-label {
+  font-size: 0.52rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #888;
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.sticker-val {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink);
+  display: block;
+}

@@ -1,0 +1,118 @@
+.contact-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.contact-big {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+  margin-bottom: 1.1rem;
+}
+
+.contact-big .pink {
+  color: var(--pink-dark);
+}
+
+.contact-note {
+  font-size: 0.84rem;
+  font-weight: 300;
+  line-height: 1.65;
+  color: var(--muted);
+  max-width: 300px;
+  margin-bottom: 1.5rem;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  text-decoration: none;
+  color: var(--ink);
+  font-family: 'Space Mono', monospace;
+  font-size: 0.68rem;
+  padding: 0.55rem 0.8rem;
+  border: var(--border-thin);
+  background: #fff;
+  transition: all 0.2s;
+}
+
+.contact-link:hover {
+  background: var(--pink-light);
+  border-color: var(--pink-dark);
+}
+
+.contact-link-label {
+  font-size: 0.52rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #999;
+  min-width: 65px;
+}
+
+/* ─── Doodle board ─── */
+.contact-right {
+  display: flex;
+  justify-content: center;
+}
+
+.doodle-board {
+  background: var(--yellow-light);
+  border: var(--border);
+  padding: 1.6rem;
+  transform: rotate(1.2deg);
+  width: 100%;
+  max-width: 340px;
+  transition: transform 0.2s;
+}
+
+.doodle-board:hover {
+  transform: rotate(0deg);
+}
+
+.doodle-title {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.58rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 1rem;
+}
+
+.doodle-list {
+  list-style: none;
+}
+
+.doodle-list li {
+  font-family: 'Fraunces', serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 0.35rem 0;
+  border-bottom: 1px dashed #ccc;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--ink);
+}
+
+.doodle-list li:last-child {
+  border-bottom: none;
+}
+
+.doodle-list li::before {
+  content: '✓';
+  color: #2a6e4e;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.7rem;
+  flex-shrink: 0;
+}
